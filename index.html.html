@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Just for You ☕💖</title>
+  <style>
+    body {
+      background: linear-gradient(#ffe6f0, #fff);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 30px;
+      overflow: hidden;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 420px;
+      margin: auto;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      color: #ff4d88;
+    }
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+    button {
+      padding: 14px 22px;
+      font-size: 16px;
+      border: none;
+      border-radius: 14px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff4d88;
+      color: white;
+    }
+    .yes {
+      background: #ffe6f0;
+      color: #ff4d88;
+    }
+    .heart {
+      position: absolute;
+      color: #ff4d88;
+      animation: float 6s infinite;
+      font-size: 18px;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-800px); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Hey 💖</h1>
+  <p>
+    sibi sibi sibi sibiiiii<br><br>
+    cold coffee kudika polama??<br>
+    
+    Nee vandhu dhaa aganum hehhehe 😊
+  </p>
+
+  <button class="yes"
+    onclick="window.location.href='https://wa.me/917994302898?text=Yes!!%20Cold%20coffee%20with%20you%20sounds%20really%20nice%20☕💖'">
+    YES ☕💖
+  </button>
+
+  <button class="yes"
+    onclick="window.location.href='https://wa.me/917994302898?text=Hey%20this%20was%20really%20sweet%20😊%20Let’s%20talk'">
+    Yes 😊
+  </button>
+</div>
+
+<script>
+  for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+    document.body.appendChild(heart);
+  }
+</script>
+
+</body>
+</html>
